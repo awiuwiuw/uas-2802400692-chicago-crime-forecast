@@ -20,7 +20,8 @@ Chicago police district commanders must decide each week how many patrol hours e
 3. **Prescriptive:** If patrol hours are allocated in proportion to the forecast, how many hours are misallocated compared with equal or last-week allocation, and which districts should be flagged for a surge?
 
 ## Dashboard
-`dashboard/dashboard.html` (standalone, no login; open it in a browser). Public link: [add GitHub Pages link if you enable it].
+`dashboard/dashboard.html` (standalone, no login; open it in a browser). Public link (GitHub Pages): https://awiuwiuw.github.io/uas-2802400692-chicago-crime-forecast/dashboard/dashboard.html
+**Slides:** `slides/Chicago_Patrol_Analytics.pdf`
 
 ## How to run the notebook
 ```bash
